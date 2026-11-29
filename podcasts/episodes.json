@@ -1,6 +1,18 @@
 {
   "episodes": [
     {
+      "show": "world-briefing",
+      "showName": "The World Briefing · Hollis & Tessa",
+      "kind": "episode",
+      "num": 30,
+      "date": "2026-11-29",
+      "title": "Spain Votes, an Earthquake Shakes Los Angeles, and Yemen's Coalition Talks Peace",
+      "slug": "spain-votes-an-earthquake-shakes-los-angeles-and-yemens-coalition-talks-peace-2026-11-29",
+      "duration": 642,
+      "cover": "spain-votes-an-earthquake-shakes-los-angeles-and-yemens-coalition-talks-peace-2026-11-29.jpg",
+      "description": "Hollis and Tessa with Sunday's briefing: Spain votes in a snap election that could bring the far right into national government; a magnitude 5.0 earthquake and dozens of aftershocks shake the Los Angeles coast with no major damage reported; Congress returns to Washington facing a December 11 funding deadline and leadership contests, while the AP reports President Trump is holding to his agenda after the midterms; regulators close United Fidelity Bank, the largest bank failure in more than two years; the Saudi-led coalition says Yemen's war could end if the Houthis accept a U.N.-backed peace plan; Taiwan's ruling party makes gains in local elections while the opposition holds Taipei; the Philippines challenges a Chinese research vessel; Black Friday online spending hits a record 13.1 billion dollars; and Beach Boys co-founder Mike Love dies at 85."
+    },
+    {
       "show": "leo-and-virgo",
       "showName": "Leo and Virgo · Leo & Vera",
       "kind": "episode",
