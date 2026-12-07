@@ -1364,6 +1364,18 @@
    "duration": 1207,
    "cover": "2004-the-year-magic-learned-the-hard-way-2026-12-07.jpg",
    "description": "Walter and Maya cover 2004 in Magic: Darksteel and indestructible, Skullclamp breaking Standard, Fifth Dawn and the debut of scry, a fifteen-year-old World Champion, Champions of Kamigawa and the legend rule rewrite, and Unhinged."
+  },
+  {
+   "show": "history",
+   "showName": "History of Magic",
+   "kind": "episode",
+   "num": 3,
+   "date": "2026-12-07",
+   "title": "2026: The Year Magic Went Everywhere",
+   "slug": "2026-the-year-magic-went-everywhere-2026-12-07",
+   "duration": 1245,
+   "cover": "2026-the-year-magic-went-everywhere-2026-12-07.jpg",
+   "description": "Walter and Maya cover 2026 in Magic: seven sets from Lorwyn Eclipsed to Star Trek, the loss of Kai Budde, Jace's death in Reality Fracture, Christoffer Larsen's Player of the Year season, and Worlds 32."
   }
  ],
  "shows": {
