@@ -1,6 +1,18 @@
 {
   "episodes": [
     {
+      "show": "world-briefing",
+      "showName": "The World Briefing · Hollis & Tessa",
+      "kind": "episode",
+      "num": 42,
+      "date": "2026-12-12",
+      "title": "Shutdown Averted, Blasts Rock a Serbian Factory, and a Holiday Ceasefire Takes Shape",
+      "slug": "shutdown-averted-blasts-rock-a-serbian-factory-and-a-holiday-ceasefire-takes-shape-2026-12-12",
+      "duration": 657,
+      "cover": "shutdown-averted-blasts-rock-a-serbian-factory-and-a-holiday-ceasefire-takes-shape-2026-12-12.jpg",
+      "description": "Hollis and Tessa with Saturday's briefing: the Senate passes the House funding bill eighty-two to fourteen, hours before the midnight deadline, sending it to President Trump and funding most agencies through March nineteenth; the House passes a five-year farm bill and, a day earlier, votes to direct the president to end hostilities with Iran; one person is killed in a Milwaukee Islamic center shooting; Maryland declares the first state emergency over cyberattacks; explosions at a Serbian explosives factory kill at least seven and injure more than one thousand three hundred; President Trump announces Russian agreement to holiday ceasefires in Ukraine with a prisoner exchange planned; rival rallies are set for Tel Aviv tonight; leaders prepare for next week's G twenty summit in Miami; markets close mixed after Friday's rebound; and fans in Japan mourn Punch the macaque."
+    },
+    {
       "show": "leo-and-virgo",
       "showName": "Leo and Virgo · Leo & Vera",
       "kind": "episode",
