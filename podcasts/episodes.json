@@ -1,6 +1,18 @@
 {
   "episodes": [
     {
+      "show": "leo-and-virgo",
+      "showName": "Leo and Virgo · Leo & Vera",
+      "kind": "episode",
+      "num": 63,
+      "date": "2026-12-13",
+      "title": "The Sunday Nap",
+      "slug": "leo-and-virgo-63-the-sunday-nap-2026-12-13",
+      "duration": 326,
+      "cover": "leo-and-virgo-63-the-sunday-nap-2026-12-13.jpg",
+      "description": "Episode sixty-three: Leo and Vera settle the Sunday nap — Leo caught snoring in the recliner insisting he was resting his eyes, Vera's three rules of shoes off, blanket on, and nap after lunch not at five, the recliner-and-couch compromise with no vacuuming around his feet and no mid-nap truck project, her book-open-on-the-lap naps, and the settled rule of one quiet hour taken on purpose, plus today's horoscope for both signs."
+    },
+    {
       "show": "world-briefing",
       "showName": "The World Briefing · Hollis & Tessa",
       "kind": "episode",
