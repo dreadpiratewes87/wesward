@@ -1,6 +1,18 @@
 {
  "episodes": [
   {
+   "show": "world-briefing",
+   "showName": "The World Briefing · Hollis & Tessa",
+   "kind": "episode",
+   "num": 47,
+   "date": "2026-12-17",
+   "title": "House Rejects the Defense Bill, Ukraine's Prisoner Swap Grows, and Europe Signs With India",
+   "slug": "house-rejects-the-defense-bill-ukraines-prisoner-swap-grows-and-europe-signs-with-india-2026-12-17",
+   "duration": 564,
+   "cover": "house-rejects-the-defense-bill-ukraines-prisoner-swap-grows-and-europe-signs-with-india-2026-12-17.jpg",
+   "description": "Hollis and Tessa with Thursday's briefing: the House votes down the defense bill two hundred sixteen to two hundred five, its third failure, as senators prepare to work through the weekend; the Senate takes up the five-year farm bill with a key procedural vote late this morning; Commerce Secretary Howard Lutnick faces bipartisan Senate questions on Nvidia chip exports to China; Russia and Ukraine complete the second day of the war's largest prisoner exchange, one thousand two freed by each side; European Union leaders open Ukraine and Moldova's final membership talks; India and the EU sign their free trade deal in Brussels; the Security Council deadlocks again over the next U N secretary general; Wall Street rebounds as chip stocks recover; and Wisdom, the seventy-five-year-old albatross, returns to Midway."
+  },
+  {
    "show": "leo-and-virgo",
    "showName": "Leo and Virgo · Leo & Vera",
    "kind": "episode",
