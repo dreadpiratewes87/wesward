@@ -1,6 +1,18 @@
 {
  "episodes": [
   {
+   "show": "world-briefing",
+   "showName": "The World Briefing · Hollis & Tessa",
+   "kind": "episode",
+   "num": 50,
+   "date": "2026-12-20",
+   "title": "Senate Wraps at Dawn, Romania Downs a Drone, and BYU Stuns Indiana",
+   "slug": "senate-wraps-at-dawn-romania-downs-a-drone-and-byu-stuns-indiana-2026-12-20",
+   "duration": 550,
+   "cover": "senate-wraps-at-dawn-romania-downs-a-drone-and-byu-stuns-indiana-2026-12-20.jpg",
+   "description": "Hollis and Tessa with Sunday's briefing: the Senate adjourns at four twenty-five in the morning after passing the college sports overhaul seventy-one to twenty-seven, renewing FISA surveillance seventy-three to twenty-five, and confirming more than one hundred nominees, while the defense bill is blocked for the first time in sixty-five years; Senator Coons says he will investigate how the country went to war with Iran; a Christmas storm threatens the busiest travel days of the season; Romanian F sixteens shoot down a drone over the Black Sea; Pope Leo welcomes the Ukraine Christmas ceasefires; famine looms in South Sudan; and B Y U beats defending champion Indiana thirty-one to twenty-one for its first playoff win."
+  },
+  {
    "show": "leo-and-virgo",
    "showName": "Leo and Virgo · Leo & Vera",
    "kind": "episode",
